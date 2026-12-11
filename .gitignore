@@ -1,0 +1,13 @@
+**/node_modules/
+**/dist/
+**/target/
+**/backupdb.sql
+**/.classpath
+**/.project
+**/.settings/
+**/.env
+**/.env.*
+
+/team-source/
+
+/team-source/
